@@ -1,0 +1,19 @@
+{
+  "name": "ecommerce-backend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Generic multi-tenant E-commerce Backend platform for pluggable storefronts",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspace=@ecommerce/api",
+    "dev:api": "npm run dev --workspace=@ecommerce/api",
+    "dev:storefront": "npm run dev --workspace=@ecommerce/storefront-apple-accessories"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,7 @@
+name = "metro-gadgetz-storefront"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-03-01"
+
+[[services]]
+binding = "API"
+service = "commerce-platform-api"
